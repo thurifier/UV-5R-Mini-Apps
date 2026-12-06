@@ -116,8 +116,8 @@ static void key_tick(void)
 static void enter(void)
 {
 	if (!C.inited) {                     /* .ram2 is not cleared at start-up */
-		put(C.text, "VVV DE N0CALL");
-		C.wpm = 15;
+		put(C.text, "DY7LRN");
+		C.wpm = 20;
 		C.every_min = 10;
 		C.inited = true;
 	}
